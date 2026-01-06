@@ -1,0 +1,7 @@
+{
+  "name": "Armenian Tutor AI",
+  "description": "A real-time Armenian language learning app using Gemini Live API for conversational voice tutoring and history tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
